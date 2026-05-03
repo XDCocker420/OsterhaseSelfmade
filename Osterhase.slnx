@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="NetworkLib/NetworkLib.csproj" />
+  <Project Path="Osterhase/Osterhase.csproj" />
+  <Project Path="Server/Server.csproj" />
+</Solution>
